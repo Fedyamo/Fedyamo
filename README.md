@@ -1,6 +1,6 @@
 <div align="center">
 
-# Привет, я Fedyamo 👋
+# Fedyamo 
 
 ### Пентестер · CTF-игрок
 
